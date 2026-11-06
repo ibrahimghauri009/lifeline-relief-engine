@@ -1,0 +1,8 @@
+LIFELINE - Design and Analysis of Algorithms
+Group number: 42
+Generator seed: 42
+
+Name | Section
+Ibrahim Ghauri | DS-A
+Ali Haroon | DS-A
+Measam | DS-A
