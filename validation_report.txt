@@ -1,0 +1,88 @@
+LIFELINE PHASE 1 | seed 42
+
+FULL DATASET
+42-00 PASS
+42-01 PASS
+42-02 PASS
+42-03 PASS
+42-04 PASS
+42-05 PASS
+42-06 PASS
+42-07 PASS
+42-08 PASS
+42-09 PASS
+42-10 PASS
+42-11 PASS
+42-12 PASS
+42-13 PASS
+42-14 PASS
+42-15 PASS
+42-16 PASS
+42-17 PASS
+42-18 PASS
+42-19 PASS
+42-20 PASS
+42-21 PASS
+42-22 PASS
+42-23 PASS
+42-24 PASS
+42-25 PASS
+42-26 PASS
+42-27 PASS
+42-28 PASS
+42-29 PASS
+42-30 PASS
+42-31 PASS
+42-32 PASS
+42-33 PASS
+42-34 PASS
+42-35 PASS
+42-36 PASS
+42-37 PASS
+42-38 PASS
+42-39 PASS
+42-40 PASS
+42-41 PASS
+42-42 PASS
+42-43 PASS
+42-44 PASS
+42-45 PASS
+42-46 PASS
+42-47 PASS
+42-48 PASS
+42-49 PASS
+50/50 cases passed
+
+VARIETY AND TRAP MEASUREMENTS
+Small cargo greedy failures: 13 (minimum 5)
+Small route cost/hop differences: 11 (minimum 5)
+M/L safety ratios, low/middle/high: 6/12/8 (minima 5/8/5)
+42-46: 4/5 monotone crate fields
+42-47: greedy 22, exact 100
+42-48: HQ farthest 1653 roads, target 1 fewest-road cost 66, cheapest 12
+42-49: period condition True, 6/6 qualifying prefixes
+
+ISOLATED BASELINES AND MUTATION TESTS
+42-00_valid.xlsx: PASS
+42-00_broken_wrong_tier.xlsx: REJECTED AS EXPECTED (V1) | V1 case_id, seed, case number, tier and scenario disagree
+42-00_broken_zero_weight.xlsx: REJECTED AS EXPECTED (V2) | V2 crate value outside permitted range; V5 small claims do not match independently computed optima
+42-00_broken_negative_location_penalty.xlsx: REJECTED AS EXPECTED (V2) | V2 invalid location type or penalty
+42-00_broken_bad_road_endpoint.xlsx: REJECTED AS EXPECTED (V3) | V3 bad road endpoints
+42-00_broken_duplicate_closed_road.xlsx: REJECTED AS EXPECTED (V4) | V4 waves overlap or exceed their size limit
+42-00_broken_bad_radio_count.xlsx: REJECTED AS EXPECTED (V5) | V5 wrong overlapping count, pattern symbols, or presence mix
+42-03_valid.xlsx: PASS
+42-03_broken_huge_safety_vars.xlsx: REJECTED AS EXPECTED (V2) | V2 safety_vars size 1000000000000 outside 6..15; V2 safety rule ratio outside 2..6; V6 invalid planted switch assignment
+42-03_broken_bad_cargo_claim.xlsx: REJECTED AS EXPECTED (V5) | V5 small claims do not match independently computed optima
+42-03_broken_bad_tour_length.xlsx: REJECTED AS EXPECTED (V6) | V6 planted tour length is wrong
+42-03_broken_bad_sensor_cover.xlsx: REJECTED AS EXPECTED (V6) | V6 planted sensor cover is invalid
+42-03_broken_bad_ration_target.xlsx: REJECTED AS EXPECTED (V6) | V6 planted ration sum does not equal target
+42-03_broken_urban_no_rare_crates.xlsx: REJECTED AS EXPECTED (V7) | V7 crate category share fails the story signature
+42-46_valid.xlsx: PASS
+42-46_broken_unordered_dock.xlsx: REJECTED AS EXPECTED (V8) | V8 dock order is monotone in fewer than three fields
+42-47_valid.xlsx: PASS
+42-47_broken_greedy_now_wins.xlsx: REJECTED AS EXPECTED (V8) | V8 density greedy exceeds 60% of optimum
+42-48_valid.xlsx: PASS
+42-48_broken_cheap_direct_road.xlsx: REJECTED AS EXPECTED (V8) | V8 road-distance or 1.5x route condition fails
+42-49_valid.xlsx: PASS
+42-49_broken_nonrepeating_radio.xlsx: REJECTED AS EXPECTED (V8) | V5 wrong overlapping count, pattern symbols, or presence mix; V8 repeat coverage or near-miss prefix rule fails
+16/16 broken copies rejected with the expected rule
