@@ -1,0 +1,461 @@
+case_id,module,measure,value,reference,ratio
+42-00,A,greedy value / optimum,23,100,0.23
+42-00,C,earliest-finish value / best value,352,498,0.7068
+42-00,G,greedy multiplications / optimum,198144,63648,3.1131
+42-00,G,greedy drum price / optimum,329,329,1.0
+42-00,E,Huffman bits / fixed-width bits,2392,2748,0.8705
+42-00,B,fewest-roads cost / cheapest cost (target 1),66,10,6.6
+42-00,B,fewest-roads cost / cheapest cost (target 3),31,31,1.0
+42-00,B,fewest-roads cost / cheapest cost (target 11),100,100,1.0
+42-00,H,nearest-neighbour tour / optimal tour,3100,3100,1.0
+42-01,A,greedy value / optimum,23,100,0.23
+42-01,C,earliest-finish value / best value,193,410,0.4707
+42-01,G,greedy multiplications / optimum,27150,27150,1.0
+42-01,G,greedy drum price / optimum,264,264,1.0
+42-01,E,Huffman bits / fixed-width bits,1367,1584,0.863
+42-01,B,fewest-roads cost / cheapest cost (target 1),66,14,4.7143
+42-01,B,fewest-roads cost / cheapest cost (target 3),19,19,1.0
+42-01,B,fewest-roads cost / cheapest cost (target 5),74,22,3.3636
+42-01,H,nearest-neighbour tour / optimal tour,2908,2908,1.0
+42-02,A,greedy value / optimum,23,100,0.23
+42-02,C,earliest-finish value / best value,319,400,0.7975
+42-02,G,greedy multiplications / optimum,7344,7344,1.0
+42-02,G,greedy drum price / optimum,459,459,1.0
+42-02,E,Huffman bits / fixed-width bits,1721,1986,0.8666
+42-02,B,fewest-roads cost / cheapest cost (target 1),64,12,5.3333
+42-02,B,fewest-roads cost / cheapest cost (target 3),13,13,1.0
+42-02,B,fewest-roads cost / cheapest cost (target 6),44,44,1.0
+42-02,H,nearest-neighbour tour / optimal tour,3286,2652,1.2391
+42-03,A,greedy value / optimum,23,100,0.23
+42-03,C,earliest-finish value / best value,218,233,0.9356
+42-03,G,greedy multiplications / optimum,154264,154264,1.0
+42-03,G,greedy drum price / optimum,168,168,1.0
+42-03,E,Huffman bits / fixed-width bits,1595,1872,0.852
+42-03,B,fewest-roads cost / cheapest cost (target 1),66,10,6.6
+42-03,B,fewest-roads cost / cheapest cost (target 3),49,22,2.2273
+42-03,B,fewest-roads cost / cheapest cost (target 8),47,47,1.0
+42-03,H,nearest-neighbour tour / optimal tour,2826,2730,1.0352
+42-04,A,greedy value / optimum,23,100,0.23
+42-04,C,earliest-finish value / best value,610,625,0.976
+42-04,G,greedy multiplications / optimum,138404,138404,1.0
+42-04,G,greedy drum price / optimum,110,110,1.0
+42-04,E,Huffman bits / fixed-width bits,1152,1344,0.8571
+42-04,B,fewest-roads cost / cheapest cost (target 1),64,12,5.3333
+42-04,B,fewest-roads cost / cheapest cost (target 3),19,19,1.0
+42-04,B,fewest-roads cost / cheapest cost (target 10),137,137,1.0
+42-04,H,nearest-neighbour tour / optimal tour,3862,3386,1.1406
+42-05,A,greedy value / optimum,23,100,0.23
+42-05,C,earliest-finish value / best value,180,233,0.7725
+42-05,G,greedy multiplications / optimum,179244,122760,1.4601
+42-05,G,greedy drum price / optimum,136,136,1.0
+42-05,E,Huffman bits / fixed-width bits,1650,2604,0.6336
+42-05,B,fewest-roads cost / cheapest cost (target 1),66,10,6.6
+42-05,B,fewest-roads cost / cheapest cost (target 3),36,36,1.0
+42-05,B,fewest-roads cost / cheapest cost (target 7),14,14,1.0
+42-05,H,nearest-neighbour tour / optimal tour,4182,3546,1.1794
+42-06,A,greedy value / optimum,343,343,1.0
+42-06,C,earliest-finish value / best value,352,358,0.9832
+42-06,G,greedy multiplications / optimum,105008,76784,1.3676
+42-06,G,greedy drum price / optimum,125,125,1.0
+42-06,E,Huffman bits / fixed-width bits,1581,1836,0.8611
+42-06,B,fewest-roads cost / cheapest cost (target 1),48,48,1.0
+42-06,B,fewest-roads cost / cheapest cost (target 3),67,67,1.0
+42-06,B,fewest-roads cost / cheapest cost (target 7),118,116,1.0172
+42-06,H,nearest-neighbour tour / optimal tour,3072,2506,1.2259
+42-07,A,greedy value / optimum,249,249,1.0
+42-07,C,earliest-finish value / best value,470,509,0.9234
+42-07,G,greedy multiplications / optimum,24660,15696,1.5711
+42-07,G,greedy drum price / optimum,357,357,1.0
+42-07,E,Huffman bits / fixed-width bits,1826,2100,0.8695
+42-07,B,fewest-roads cost / cheapest cost (target 1),47,47,1.0
+42-07,B,fewest-roads cost / cheapest cost (target 3),14,14,1.0
+42-07,B,fewest-roads cost / cheapest cost (target 9),156,156,1.0
+42-07,H,nearest-neighbour tour / optimal tour,3060,3060,1.0
+42-08,A,greedy value / optimum,449,467,0.9615
+42-08,C,earliest-finish value / best value,294,434,0.6774
+42-08,G,greedy multiplications / optimum,187960,187960,1.0
+42-08,G,greedy drum price / optimum,294,294,1.0
+42-08,E,Huffman bits / fixed-width bits,1974,2262,0.8727
+42-08,B,fewest-roads cost / cheapest cost (target 1),45,45,1.0
+42-08,B,fewest-roads cost / cheapest cost (target 3),110,84,1.3095
+42-08,B,fewest-roads cost / cheapest cost (target 7),76,48,1.5833
+42-08,H,nearest-neighbour tour / optimal tour,3220,3220,1.0
+42-09,A,greedy value / optimum,273,281,0.9715
+42-09,C,earliest-finish value / best value,590,590,1.0
+42-09,G,greedy multiplications / optimum,748230,748230,1.0
+42-09,G,greedy drum price / optimum,296,296,1.0
+42-09,E,Huffman bits / fixed-width bits,1300,1512,0.8598
+42-09,B,fewest-roads cost / cheapest cost (target 1),52,38,1.3684
+42-09,B,fewest-roads cost / cheapest cost (target 3),39,39,1.0
+42-09,B,fewest-roads cost / cheapest cost (target 6),53,44,1.2045
+42-09,H,nearest-neighbour tour / optimal tour,2690,2602,1.0338
+42-10,A,greedy value / optimum,282,282,1.0
+42-10,C,earliest-finish value / best value,460,542,0.8487
+42-10,G,greedy multiplications / optimum,212388,212388,1.0
+42-10,G,greedy drum price / optimum,212,212,1.0
+42-10,E,Huffman bits / fixed-width bits,1049,1218,0.8612
+42-10,B,fewest-roads cost / cheapest cost (target 1),42,42,1.0
+42-10,B,fewest-roads cost / cheapest cost (target 3),111,111,1.0
+42-10,B,fewest-roads cost / cheapest cost (target 11),339,339,1.0
+42-10,H,nearest-neighbour tour / optimal tour,3968,3582,1.1078
+42-11,A,greedy value / optimum,296,319,0.9279
+42-11,C,earliest-finish value / best value,282,430,0.6558
+42-11,G,greedy multiplications / optimum,240016,46857,5.1223
+42-11,G,greedy drum price / optimum,316,316,1.0
+42-11,E,Huffman bits / fixed-width bits,1811,2850,0.6354
+42-11,B,fewest-roads cost / cheapest cost (target 1),13,13,1.0
+42-11,B,fewest-roads cost / cheapest cost (target 3),8,8,1.0
+42-11,B,fewest-roads cost / cheapest cost (target 6),34,34,1.0
+42-11,H,nearest-neighbour tour / optimal tour,3088,3088,1.0
+42-12,A,greedy value / optimum,435,435,1.0
+42-12,C,earliest-finish value / best value,612,627,0.9761
+42-12,G,greedy multiplications / optimum,321296,172748,1.8599
+42-12,G,greedy drum price / optimum,636,636,1.0
+42-12,E,Huffman bits / fixed-width bits,1360,1584,0.8586
+42-12,B,fewest-roads cost / cheapest cost (target 1),6,6,1.0
+42-12,B,fewest-roads cost / cheapest cost (target 3),45,45,1.0
+42-12,B,fewest-roads cost / cheapest cost (target 9),92,92,1.0
+42-12,H,nearest-neighbour tour / optimal tour,4572,4400,1.0391
+42-13,A,greedy value / optimum,312,351,0.8889
+42-13,C,earliest-finish value / best value,358,421,0.8504
+42-13,G,greedy multiplications / optimum,224196,123438,1.8163
+42-13,G,greedy drum price / optimum,252,252,1.0
+42-13,E,Huffman bits / fixed-width bits,1806,2076,0.8699
+42-13,B,fewest-roads cost / cheapest cost (target 1),35,35,1.0
+42-13,B,fewest-roads cost / cheapest cost (target 3),51,51,1.0
+42-13,B,fewest-roads cost / cheapest cost (target 5),51,51,1.0
+42-13,H,nearest-neighbour tour / optimal tour,3262,3236,1.008
+42-14,A,greedy value / optimum,236,251,0.9402
+42-14,C,earliest-finish value / best value,94,256,0.3672
+42-14,G,greedy multiplications / optimum,205184,205184,1.0
+42-14,G,greedy drum price / optimum,250,250,1.0
+42-14,E,Huffman bits / fixed-width bits,1772,2064,0.8585
+42-14,B,fewest-roads cost / cheapest cost (target 1),12,12,1.0
+42-14,B,fewest-roads cost / cheapest cost (target 3),99,41,2.4146
+42-14,B,fewest-roads cost / cheapest cost (target 7),45,38,1.1842
+42-14,H,nearest-neighbour tour / optimal tour,4212,4002,1.0525
+42-15,A,greedy value / optimum,260,276,0.942
+42-15,C,earliest-finish value / best value,319,540,0.5907
+42-15,G,greedy multiplications / optimum,157760,152116,1.0371
+42-15,G,greedy drum price / optimum,270,270,1.0
+42-15,E,Huffman bits / fixed-width bits,1605,1848,0.8685
+42-15,B,fewest-roads cost / cheapest cost (target 1),31,31,1.0
+42-15,B,fewest-roads cost / cheapest cost (target 3),57,57,1.0
+42-15,B,fewest-roads cost / cheapest cost (target 9),39,39,1.0
+42-15,H,nearest-neighbour tour / optimal tour,3208,3044,1.0539
+42-16,A,greedy value / optimum,420,420,1.0
+42-16,C,earliest-finish value / best value,507,587,0.8637
+42-16,G,greedy multiplications / optimum,40977,35019,1.1701
+42-16,G,greedy drum price / optimum,574,574,1.0
+42-16,E,Huffman bits / fixed-width bits,1174,1362,0.862
+42-16,B,fewest-roads cost / cheapest cost (target 1),48,48,1.0
+42-16,B,fewest-roads cost / cheapest cost (target 3),133,133,1.0
+42-16,B,fewest-roads cost / cheapest cost (target 6),176,176,1.0
+42-16,H,nearest-neighbour tour / optimal tour,4988,3984,1.252
+42-17,A,greedy value / optimum,438,449,0.9755
+42-17,C,earliest-finish value / best value,546,632,0.8639
+42-17,G,greedy multiplications / optimum,34172,34172,1.0
+42-17,G,greedy drum price / optimum,153,153,1.0
+42-17,E,Huffman bits / fixed-width bits,1010,1644,0.6144
+42-17,B,fewest-roads cost / cheapest cost (target 1),43,43,1.0
+42-17,B,fewest-roads cost / cheapest cost (target 3),103,87,1.1839
+42-17,B,fewest-roads cost / cheapest cost (target 10),105,89,1.1798
+42-17,H,nearest-neighbour tour / optimal tour,5036,3676,1.37
+42-18,A,greedy value / optimum,280,280,1.0
+42-18,C,earliest-finish value / best value,556,645,0.862
+42-18,G,greedy multiplications / optimum,22690,22690,1.0
+42-18,G,greedy drum price / optimum,430,430,1.0
+42-18,E,Huffman bits / fixed-width bits,1638,1896,0.8639
+42-18,B,fewest-roads cost / cheapest cost (target 1),24,24,1.0
+42-18,B,fewest-roads cost / cheapest cost (target 3),69,69,1.0
+42-18,B,fewest-roads cost / cheapest cost (target 5),39,39,1.0
+42-18,H,nearest-neighbour tour / optimal tour,3624,3586,1.0106
+42-19,A,greedy value / optimum,333,333,1.0
+42-19,C,earliest-finish value / best value,313,365,0.8575
+42-19,G,greedy multiplications / optimum,555892,40152,13.8447
+42-19,G,greedy drum price / optimum,507,507,1.0
+42-19,E,Huffman bits / fixed-width bits,2180,2526,0.863
+42-19,B,fewest-roads cost / cheapest cost (target 1),14,14,1.0
+42-19,B,fewest-roads cost / cheapest cost (target 3),17,17,1.0
+42-19,B,fewest-roads cost / cheapest cost (target 8),65,65,1.0
+42-19,H,nearest-neighbour tour / optimal tour,3164,3154,1.0032
+42-20,A,greedy value / optimum,2764,2786,0.9921
+42-20,C,earliest-finish value / best value,1116,1595,0.6997
+42-20,G,greedy multiplications / optimum,1543719,498665,3.0957
+42-20,G,greedy drum price / optimum,7334,7334,1.0
+42-20,E,Huffman bits / fixed-width bits,31997,36258,0.8825
+42-20,B,fewest-roads cost / cheapest cost (target 1),36,36,1.0
+42-20,B,fewest-roads cost / cheapest cost (target 3),129,124,1.0403
+42-20,B,fewest-roads cost / cheapest cost (target 101),187,106,1.7642
+42-20,H,nearest-neighbour tour / optimal tour,3744,3586,1.0441
+42-21,A,greedy value / optimum,4257,4257,1.0
+42-21,C,earliest-finish value / best value,1399,1830,0.7645
+42-21,G,greedy multiplications / optimum,3016007,265866,11.3441
+42-21,G,greedy drum price / optimum,2824,2826,0.9993
+42-21,E,Huffman bits / fixed-width bits,52860,59904,0.8824
+42-21,B,fewest-roads cost / cheapest cost (target 1),30,30,1.0
+42-21,B,fewest-roads cost / cheapest cost (target 3),87,87,1.0
+42-21,B,fewest-roads cost / cheapest cost (target 89),175,132,1.3258
+42-21,H,nearest-neighbour tour / optimal tour,5070,4328,1.1714
+42-22,A,greedy value / optimum,7453,7453,1.0
+42-22,C,earliest-finish value / best value,901,1099,0.8198
+42-22,G,greedy multiplications / optimum,968492,274310,3.5306
+42-22,G,greedy drum price / optimum,4947,4947,1.0
+42-22,E,Huffman bits / fixed-width bits,19093,21696,0.88
+42-22,B,fewest-roads cost / cheapest cost (target 1),29,29,1.0
+42-22,B,fewest-roads cost / cheapest cost (target 3),87,87,1.0
+42-22,B,fewest-roads cost / cheapest cost (target 88),2399,2399,1.0
+42-22,H,nearest-neighbour tour / optimal tour,4982,4526,1.1008
+42-23,A,greedy value / optimum,3272,3280,0.9976
+42-23,C,earliest-finish value / best value,1579,1999,0.7899
+42-23,G,greedy multiplications / optimum,1673991,120810,13.8564
+42-23,G,greedy drum price / optimum,4961,4961,1.0
+42-23,E,Huffman bits / fixed-width bits,15284,23994,0.637
+42-23,B,fewest-roads cost / cheapest cost (target 1),38,38,1.0
+42-23,B,fewest-roads cost / cheapest cost (target 3),66,66,1.0
+42-23,B,fewest-roads cost / cheapest cost (target 103),137,137,1.0
+42-23,H,nearest-neighbour tour / optimal tour,4548,3642,1.2488
+42-24,A,greedy value / optimum,2451,2477,0.9895
+42-24,C,earliest-finish value / best value,1673,2135,0.7836
+42-24,G,greedy multiplications / optimum,466980,440424,1.0603
+42-24,G,greedy drum price / optimum,1134,1134,1.0
+42-24,E,Huffman bits / fixed-width bits,15715,17874,0.8792
+42-24,B,fewest-roads cost / cheapest cost (target 1),44,44,1.0
+42-24,B,fewest-roads cost / cheapest cost (target 3),104,104,1.0
+42-24,B,fewest-roads cost / cheapest cost (target 89),125,125,1.0
+42-24,H,nearest-neighbour tour / optimal tour,4852,4346,1.1164
+42-25,A,greedy value / optimum,6742,6750,0.9988
+42-25,C,earliest-finish value / best value,1380,1462,0.9439
+42-25,G,greedy multiplications / optimum,850206,125428,6.7784
+42-25,G,greedy drum price / optimum,5340,5340,1.0
+42-25,E,Huffman bits / fixed-width bits,12389,14100,0.8787
+42-25,B,fewest-roads cost / cheapest cost (target 1),18,18,1.0
+42-25,B,fewest-roads cost / cheapest cost (target 3),76,76,1.0
+42-25,B,fewest-roads cost / cheapest cost (target 66),378,317,1.1924
+42-25,H,nearest-neighbour tour / optimal tour,4430,3598,1.2312
+42-26,A,greedy value / optimum,3991,3991,1.0
+42-26,C,earliest-finish value / best value,2109,3287,0.6416
+42-26,G,greedy multiplications / optimum,3923877,272286,14.4109
+42-26,G,greedy drum price / optimum,1431,1431,1.0
+42-26,E,Huffman bits / fixed-width bits,13702,15576,0.8797
+42-26,B,fewest-roads cost / cheapest cost (target 1),24,24,1.0
+42-26,B,fewest-roads cost / cheapest cost (target 3),61,40,1.525
+42-26,B,fewest-roads cost / cheapest cost (target 71),118,109,1.0826
+42-26,H,nearest-neighbour tour / optimal tour,5314,4238,1.2539
+42-27,A,greedy value / optimum,2917,2917,1.0
+42-27,C,earliest-finish value / best value,990,1233,0.8029
+42-27,G,greedy multiplications / optimum,3879864,1062315,3.6523
+42-27,G,greedy drum price / optimum,5220,5220,1.0
+42-27,E,Huffman bits / fixed-width bits,51673,58536,0.8828
+42-27,B,fewest-roads cost / cheapest cost (target 1),30,30,1.0
+42-27,B,fewest-roads cost / cheapest cost (target 3),91,91,1.0
+42-27,B,fewest-roads cost / cheapest cost (target 105),161,158,1.019
+42-27,H,nearest-neighbour tour / optimal tour,3336,3336,1.0
+42-28,A,greedy value / optimum,4139,4156,0.9959
+42-28,C,earliest-finish value / best value,643,951,0.6761
+42-28,G,greedy multiplications / optimum,8405637,435480,19.302
+42-28,G,greedy drum price / optimum,4180,4180,1.0
+42-28,E,Huffman bits / fixed-width bits,14960,17028,0.8786
+42-28,B,fewest-roads cost / cheapest cost (target 1),8,8,1.0
+42-28,B,fewest-roads cost / cheapest cost (target 3),93,93,1.0
+42-28,B,fewest-roads cost / cheapest cost (target 89),2410,2410,1.0
+42-28,H,nearest-neighbour tour / optimal tour,4820,4254,1.1331
+42-29,A,greedy value / optimum,1795,1805,0.9945
+42-29,C,earliest-finish value / best value,1483,1830,0.8104
+42-29,G,greedy multiplications / optimum,3073633,239412,12.8383
+42-29,G,greedy drum price / optimum,5576,5576,1.0
+42-29,E,Huffman bits / fixed-width bits,8714,13608,0.6404
+42-29,B,fewest-roads cost / cheapest cost (target 1),43,43,1.0
+42-29,B,fewest-roads cost / cheapest cost (target 3),77,77,1.0
+42-29,B,fewest-roads cost / cheapest cost (target 56),128,128,1.0
+42-29,H,nearest-neighbour tour / optimal tour,5420,4732,1.1454
+42-30,A,greedy value / optimum,5822,5822,1.0
+42-30,C,earliest-finish value / best value,1366,1670,0.818
+42-30,G,greedy multiplications / optimum,1855119,1236091,1.5008
+42-30,G,greedy drum price / optimum,2761,2761,1.0
+42-30,E,Huffman bits / fixed-width bits,16217,18420,0.8804
+42-30,B,fewest-roads cost / cheapest cost (target 1),50,50,1.0
+42-30,B,fewest-roads cost / cheapest cost (target 3),69,69,1.0
+42-30,B,fewest-roads cost / cheapest cost (target 75),314,275,1.1418
+42-30,H,nearest-neighbour tour / optimal tour,4820,3744,1.2874
+42-31,A,greedy value / optimum,4643,4654,0.9976
+42-31,C,earliest-finish value / best value,1518,1905,0.7969
+42-31,G,greedy multiplications / optimum,318886,293398,1.0869
+42-31,G,greedy drum price / optimum,4582,4582,1.0
+42-31,E,Huffman bits / fixed-width bits,33982,38544,0.8816
+42-31,B,fewest-roads cost / cheapest cost (target 1),29,29,1.0
+42-31,B,fewest-roads cost / cheapest cost (target 3),122,122,1.0
+42-31,B,fewest-roads cost / cheapest cost (target 98),413,413,1.0
+42-31,H,nearest-neighbour tour / optimal tour,5026,4278,1.1748
+42-32,A,greedy value / optimum,4451,4451,1.0
+42-32,C,earliest-finish value / best value,2305,3421,0.6738
+42-32,G,greedy multiplications / optimum,274313,194392,1.4111
+42-32,G,greedy drum price / optimum,4587,4587,1.0
+42-32,E,Huffman bits / fixed-width bits,24802,28176,0.8803
+42-32,B,fewest-roads cost / cheapest cost (target 1),17,17,1.0
+42-32,B,fewest-roads cost / cheapest cost (target 3),73,66,1.1061
+42-32,B,fewest-roads cost / cheapest cost (target 104),158,158,1.0
+42-32,H,nearest-neighbour tour / optimal tour,4536,4146,1.0941
+42-33,A,greedy value / optimum,5758,5762,0.9993
+42-33,C,earliest-finish value / best value,1110,1604,0.692
+42-33,G,greedy multiplications / optimum,1755044,623565,2.8145
+42-33,G,greedy drum price / optimum,5760,5760,1.0
+42-33,E,Huffman bits / fixed-width bits,32381,36660,0.8833
+42-33,B,fewest-roads cost / cheapest cost (target 1),52,52,1.0
+42-33,B,fewest-roads cost / cheapest cost (target 3),78,66,1.1818
+42-33,B,fewest-roads cost / cheapest cost (target 43),66,66,1.0
+42-33,H,nearest-neighbour tour / optimal tour,4218,3524,1.1969
+42-34,A,greedy value / optimum,3904,3911,0.9982
+42-34,C,earliest-finish value / best value,1926,2501,0.7701
+42-34,G,greedy multiplications / optimum,3672932,189782,19.3534
+42-34,G,greedy drum price / optimum,5894,5894,1.0
+42-34,E,Huffman bits / fixed-width bits,43636,49470,0.8821
+42-34,B,fewest-roads cost / cheapest cost (target 1),16,16,1.0
+42-34,B,fewest-roads cost / cheapest cost (target 3),77,77,1.0
+42-34,B,fewest-roads cost / cheapest cost (target 78),2118,2118,1.0
+42-34,H,nearest-neighbour tour / optimal tour,4268,4130,1.0334
+42-35,A,greedy value / optimum,3684,3690,0.9984
+42-35,C,earliest-finish value / best value,1492,1773,0.8415
+42-35,G,greedy multiplications / optimum,323432,199509,1.6211
+42-35,G,greedy drum price / optimum,1984,1984,1.0
+42-35,E,Huffman bits / fixed-width bits,25446,39750,0.6402
+42-35,B,fewest-roads cost / cheapest cost (target 1),24,18,1.3333
+42-35,B,fewest-roads cost / cheapest cost (target 3),116,84,1.381
+42-35,B,fewest-roads cost / cheapest cost (target 78),145,137,1.0584
+42-35,H,nearest-neighbour tour / optimal tour,3710,3710,1.0
+42-36,A,greedy value / optimum,2819,2819,1.0
+42-36,C,earliest-finish value / best value,1088,1457,0.7467
+42-36,G,greedy multiplications / optimum,2445052,206556,11.8372
+42-36,G,greedy drum price / optimum,4360,4360,1.0
+42-36,E,Huffman bits / fixed-width bits,19588,22242,0.8807
+42-36,B,fewest-roads cost / cheapest cost (target 1),37,37,1.0
+42-36,B,fewest-roads cost / cheapest cost (target 3),73,47,1.5532
+42-36,B,fewest-roads cost / cheapest cost (target 67),237,237,1.0
+42-36,H,nearest-neighbour tour / optimal tour,4458,4204,1.0604
+42-37,A,greedy value / optimum,1901,1910,0.9953
+42-37,C,earliest-finish value / best value,1119,1509,0.7416
+42-37,G,greedy multiplications / optimum,232233,221060,1.0505
+42-37,G,greedy drum price / optimum,5088,5088,1.0
+42-37,E,Huffman bits / fixed-width bits,23461,26658,0.8801
+42-37,B,fewest-roads cost / cheapest cost (target 1),9,9,1.0
+42-37,B,fewest-roads cost / cheapest cost (target 3),103,92,1.1196
+42-37,B,fewest-roads cost / cheapest cost (target 106),167,156,1.0705
+42-37,H,nearest-neighbour tour / optimal tour,4716,4036,1.1685
+42-38,A,greedy value / optimum,5373,5392,0.9965
+42-38,C,earliest-finish value / best value,2358,3038,0.7762
+42-38,G,greedy multiplications / optimum,957170,171692,5.5749
+42-38,G,greedy drum price / optimum,1811,1817,0.9967
+42-38,E,Huffman bits / fixed-width bits,43902,49794,0.8817
+42-38,B,fewest-roads cost / cheapest cost (target 1),41,41,1.0
+42-38,B,fewest-roads cost / cheapest cost (target 3),48,48,1.0
+42-38,B,fewest-roads cost / cheapest cost (target 102),213,202,1.0545
+42-38,H,nearest-neighbour tour / optimal tour,3194,2958,1.0798
+42-39,A,greedy value / optimum,2452,2452,1.0
+42-39,C,earliest-finish value / best value,1511,2151,0.7025
+42-39,G,greedy multiplications / optimum,345124,139976,2.4656
+42-39,G,greedy drum price / optimum,5279,5279,1.0
+42-39,E,Huffman bits / fixed-width bits,39125,44382,0.8816
+42-39,B,fewest-roads cost / cheapest cost (target 1),16,16,1.0
+42-39,B,fewest-roads cost / cheapest cost (target 3),62,47,1.3191
+42-39,B,fewest-roads cost / cheapest cost (target 32),16,16,1.0
+42-39,H,nearest-neighbour tour / optimal tour,4256,4010,1.0613
+42-40,A,greedy value / optimum,18814,18815,0.9999
+42-40,C,earliest-finish value / best value,3250,4092,0.7942
+42-40,G,greedy multiplications / optimum,6874052,615576,11.1669
+42-40,G,greedy drum price / optimum,21432,21432,1.0
+42-40,E,Huffman bits / fixed-width bits,147543,166908,0.884
+42-40,B,fewest-roads cost / cheapest cost (target 1),14,14,1.0
+42-40,B,fewest-roads cost / cheapest cost (target 3),109,109,1.0
+42-40,B,fewest-roads cost / cheapest cost (target 736),21127,21127,1.0
+42-40,H,2-opt tour / nearest-neighbour tour,16008,19416,0.8245
+42-40,H,2-opt tour / MST lower bound,16008,13202,1.2125
+42-41,A,greedy value / optimum,13109,13112,0.9998
+42-41,C,earliest-finish value / best value,3272,4423,0.7398
+42-41,G,greedy multiplications / optimum,14743317,810838,18.1828
+42-41,G,greedy drum price / optimum,16744,16744,1.0
+42-41,E,Huffman bits / fixed-width bits,107363,167028,0.6428
+42-41,B,fewest-roads cost / cheapest cost (target 1),51,51,1.0
+42-41,B,fewest-roads cost / cheapest cost (target 3),131,130,1.0077
+42-41,B,fewest-roads cost / cheapest cost (target 779),376,362,1.0387
+42-41,H,2-opt tour / nearest-neighbour tour,16268,19254,0.8449
+42-41,H,2-opt tour / MST lower bound,16268,12967,1.2546
+42-42,A,greedy value / optimum,24357,24357,1.0
+42-42,C,earliest-finish value / best value,3510,4327,0.8112
+42-42,G,greedy multiplications / optimum,7610536,571802,13.3097
+42-42,G,greedy drum price / optimum,33644,33644,1.0
+42-42,E,Huffman bits / fixed-width bits,118985,134628,0.8838
+42-42,B,fewest-roads cost / cheapest cost (target 1),45,45,1.0
+42-42,B,fewest-roads cost / cheapest cost (target 3),109,109,1.0
+42-42,B,fewest-roads cost / cheapest cost (target 608),225,210,1.0714
+42-42,H,2-opt tour / nearest-neighbour tour,14938,16736,0.8926
+42-42,H,2-opt tour / MST lower bound,14938,12207,1.2237
+42-43,A,greedy value / optimum,17241,17246,0.9997
+42-43,C,earliest-finish value / best value,2836,3931,0.7214
+42-43,G,greedy multiplications / optimum,6924750,2700126,2.5646
+42-43,G,greedy drum price / optimum,26067,26067,1.0
+42-43,E,Huffman bits / fixed-width bits,135214,152994,0.8838
+42-43,B,fewest-roads cost / cheapest cost (target 1),42,42,1.0
+42-43,B,fewest-roads cost / cheapest cost (target 3),119,119,1.0
+42-43,B,fewest-roads cost / cheapest cost (target 658),582,582,1.0
+42-43,H,2-opt tour / nearest-neighbour tour,14972,17890,0.8369
+42-43,H,2-opt tour / MST lower bound,14972,11839,1.2646
+42-44,A,greedy value / optimum,19985,19990,0.9997
+42-44,C,earliest-finish value / best value,4170,5954,0.7004
+42-44,G,greedy multiplications / optimum,3411331,966426,3.5298
+42-44,G,greedy drum price / optimum,25498,25498,1.0
+42-44,E,Huffman bits / fixed-width bits,142065,160746,0.8838
+42-44,B,fewest-roads cost / cheapest cost (target 1),48,48,1.0
+42-44,B,fewest-roads cost / cheapest cost (target 3),154,154,1.0
+42-44,B,fewest-roads cost / cheapest cost (target 661),303,276,1.0978
+42-44,H,2-opt tour / nearest-neighbour tour,16904,19228,0.8791
+42-44,H,2-opt tour / MST lower bound,16904,13837,1.2217
+42-45,A,greedy value / optimum,27210,27213,0.9999
+42-45,C,earliest-finish value / best value,3296,4100,0.8039
+42-45,G,greedy multiplications / optimum,9552608,627534,15.2225
+42-45,G,greedy drum price / optimum,15930,15930,1.0
+42-45,E,Huffman bits / fixed-width bits,136304,154230,0.8838
+42-45,B,fewest-roads cost / cheapest cost (target 1),22,22,1.0
+42-45,B,fewest-roads cost / cheapest cost (target 3),105,105,1.0
+42-45,B,fewest-roads cost / cheapest cost (target 805),164,131,1.2519
+42-45,H,2-opt tour / nearest-neighbour tour,15464,18324,0.8439
+42-45,H,2-opt tour / MST lower bound,15464,12469,1.2402
+42-46,A,greedy value / optimum,20676,20698,0.9989
+42-46,C,earliest-finish value / best value,3792,4658,0.8141
+42-46,G,greedy multiplications / optimum,15413049,702644,21.9358
+42-46,G,greedy drum price / optimum,31800,31800,1.0
+42-46,E,Huffman bits / fixed-width bits,117472,132918,0.8838
+42-46,B,fewest-roads cost / cheapest cost (target 1),30,30,1.0
+42-46,B,fewest-roads cost / cheapest cost (target 3),109,109,1.0
+42-46,B,fewest-roads cost / cheapest cost (target 513),14685,14685,1.0
+42-46,H,2-opt tour / nearest-neighbour tour,15476,18378,0.8421
+42-46,H,2-opt tour / MST lower bound,15476,12506,1.2375
+42-47,A,greedy value / optimum,22,100,0.22
+42-47,C,earliest-finish value / best value,3141,3845,0.8169
+42-47,G,greedy multiplications / optimum,13317366,759061,17.5445
+42-47,G,greedy drum price / optimum,15960,15960,1.0
+42-47,E,Huffman bits / fixed-width bits,79394,123984,0.6404
+42-47,B,fewest-roads cost / cheapest cost (target 1),24,24,1.0
+42-47,B,fewest-roads cost / cheapest cost (target 3),46,46,1.0
+42-47,B,fewest-roads cost / cheapest cost (target 726),228,201,1.1343
+42-47,H,2-opt tour / nearest-neighbour tour,17768,20574,0.8636
+42-47,H,2-opt tour / MST lower bound,17768,14386,1.2351
+42-48,A,greedy value / optimum,23479,23479,1.0
+42-48,C,earliest-finish value / best value,2773,3774,0.7348
+42-48,G,greedy multiplications / optimum,9659332,895924,10.7814
+42-48,G,greedy drum price / optimum,28432,28432,1.0
+42-48,E,Huffman bits / fixed-width bits,139792,158124,0.8841
+42-48,B,fewest-roads cost / cheapest cost (target 1),66,12,5.5
+42-48,B,fewest-roads cost / cheapest cost (target 3),15,15,1.0
+42-48,B,fewest-roads cost / cheapest cost (target 1654),47750,47750,1.0
+42-48,H,2-opt tour / nearest-neighbour tour,14738,17428,0.8457
+42-48,H,2-opt tour / MST lower bound,14738,12459,1.1829
+42-49,A,greedy value / optimum,25208,25215,0.9997
+42-49,C,earliest-finish value / best value,3443,4355,0.7906
+42-49,G,greedy multiplications / optimum,11804929,663230,17.7991
+42-49,G,greedy drum price / optimum,12519,12522,0.9998
+42-49,E,Huffman bits / fixed-width bits,68448,313152,0.2186
+42-49,B,fewest-roads cost / cheapest cost (target 1),50,50,1.0
+42-49,B,fewest-roads cost / cheapest cost (target 3),66,66,1.0
+42-49,B,fewest-roads cost / cheapest cost (target 694),641,520,1.2327
+42-49,H,2-opt tour / nearest-neighbour tour,14344,16638,0.8621
+42-49,H,2-opt tour / MST lower bound,14344,11613,1.2352

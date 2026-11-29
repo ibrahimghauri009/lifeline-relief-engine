@@ -1,0 +1,631 @@
+{
+ "case_id": "42-04",
+ "status": "solved",
+ "tier": "S",
+ "scenario": 5,
+ "days": [
+  {
+   "day": 0,
+   "closed_roads": [],
+   "cargo": {
+    "usable_crates": 10,
+    "value": 100,
+    "crates": [
+     2
+    ],
+    "weight": 20
+   },
+   "routes": {
+    "reachable_count": 11,
+    "targets": {
+     "1": {
+      "cheapest_route": [
+       0,
+       2,
+       1
+      ],
+      "cheapest_cost": 12,
+      "fewest_roads_route": [
+       0,
+       1
+      ],
+      "fewest_roads": 1,
+      "fewest_roads_cost": 64
+     },
+     "3": {
+      "cheapest_route": [
+       0,
+       2,
+       3
+      ],
+      "cheapest_cost": 19,
+      "fewest_roads_route": [
+       0,
+       2,
+       3
+      ],
+      "fewest_roads": 2,
+      "fewest_roads_cost": 19
+     },
+     "10": {
+      "cheapest_route": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "cheapest_cost": 137,
+      "fewest_roads_route": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "fewest_roads": 9,
+      "fewest_roads_cost": 137
+     }
+    }
+   },
+   "cable": {
+    "locations": 11,
+    "cost": 413,
+    "roads": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "day": 1,
+   "closed_roads": [
+    8,
+    10
+   ],
+   "cargo": {
+    "usable_crates": 10,
+    "value": 100,
+    "crates": [
+     2
+    ],
+    "weight": 20
+   },
+   "routes": {
+    "reachable_count": 8,
+    "targets": {
+     "1": {
+      "cheapest_route": [
+       0,
+       2,
+       1
+      ],
+      "cheapest_cost": 12,
+      "fewest_roads_route": [
+       0,
+       1
+      ],
+      "fewest_roads": 1,
+      "fewest_roads_cost": 64
+     },
+     "3": {
+      "cheapest_route": [
+       0,
+       2,
+       3
+      ],
+      "cheapest_cost": 19,
+      "fewest_roads_route": [
+       0,
+       2,
+       3
+      ],
+      "fewest_roads": 2,
+      "fewest_roads_cost": 19
+     },
+     "10": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     }
+    }
+   },
+   "cable": {
+    "locations": 8,
+    "cost": 373,
+    "roads": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "day": 2,
+   "closed_roads": [
+    2,
+    3,
+    8,
+    10
+   ],
+   "cargo": {
+    "usable_crates": 10,
+    "value": 100,
+    "crates": [
+     2
+    ],
+    "weight": 20
+   },
+   "routes": {
+    "reachable_count": 3,
+    "targets": {
+     "1": {
+      "cheapest_route": [
+       0,
+       1
+      ],
+      "cheapest_cost": 64,
+      "fewest_roads_route": [
+       0,
+       1
+      ],
+      "fewest_roads": 1,
+      "fewest_roads_cost": 64
+     },
+     "3": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     },
+     "10": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     }
+    }
+   },
+   "cable": {
+    "locations": 3,
+    "cost": 129,
+    "roads": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "day": 3,
+   "closed_roads": [
+    2,
+    3,
+    8,
+    9,
+    10
+   ],
+   "cargo": {
+    "usable_crates": 9,
+    "value": 100,
+    "crates": [
+     2
+    ],
+    "weight": 20
+   },
+   "routes": {
+    "reachable_count": 3,
+    "targets": {
+     "1": {
+      "cheapest_route": [
+       0,
+       1
+      ],
+      "cheapest_cost": 64,
+      "fewest_roads_route": [
+       0,
+       1
+      ],
+      "fewest_roads": 1,
+      "fewest_roads_cost": 64
+     },
+     "3": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     },
+     "10": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     }
+    }
+   },
+   "cable": {
+    "locations": 3,
+    "cost": 129,
+    "roads": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "day": 4,
+   "closed_roads": [
+    2,
+    3,
+    6,
+    8,
+    9,
+    10
+   ],
+   "cargo": {
+    "usable_crates": 9,
+    "value": 100,
+    "crates": [
+     2
+    ],
+    "weight": 20
+   },
+   "routes": {
+    "reachable_count": 3,
+    "targets": {
+     "1": {
+      "cheapest_route": [
+       0,
+       1
+      ],
+      "cheapest_cost": 64,
+      "fewest_roads_route": [
+       0,
+       1
+      ],
+      "fewest_roads": 1,
+      "fewest_roads_cost": 64
+     },
+     "3": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     },
+     "10": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     }
+    }
+   },
+   "cable": {
+    "locations": 3,
+    "cost": 129,
+    "roads": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "day": 5,
+   "closed_roads": [
+    0,
+    2,
+    3,
+    6,
+    8,
+    9,
+    10
+   ],
+   "cargo": {
+    "usable_crates": 9,
+    "value": 100,
+    "crates": [
+     2
+    ],
+    "weight": 20
+   },
+   "routes": {
+    "reachable_count": 2,
+    "targets": {
+     "1": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     },
+     "3": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     },
+     "10": {
+      "cheapest_route": null,
+      "cheapest_cost": null,
+      "fewest_roads_route": null,
+      "fewest_roads": null,
+      "fewest_roads_cost": null
+     }
+    }
+   },
+   "cable": {
+    "locations": 2,
+    "cost": 91,
+    "roads": [
+     1
+    ]
+   }
+  }
+ ],
+ "windows": {
+  "most_windows": 9,
+  "most_windows_ids": [
+   1,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   15
+  ],
+  "best_value": 625,
+  "best_value_ids": [
+   2,
+   5,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   15
+  ]
+ },
+ "alarms": {
+  "released": 22,
+  "first_ten": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    7,
+    12
+   ],
+   [
+    8,
+    14
+   ],
+   [
+    9,
+    10
+   ]
+  ],
+  "mean_wait": 3.82,
+  "max_wait": 15,
+  "urgent_mean_wait": 0.43,
+  "last_release_tick": 21
+ },
+ "radio": {
+  "phrases": {
+   "C5": {
+    "count": 1,
+    "first_positions": [
+     171
+    ]
+   },
+   "K_6M": {
+    "count": 1,
+    "first_positions": [
+     104
+    ]
+   },
+   "TGF6903S": {
+    "count": 1,
+    "first_positions": [
+     117
+    ]
+   },
+   "ZY5TGF6903SL": {
+    "count": 1,
+    "first_positions": [
+     114
+    ]
+   },
+   "17CL-CNP8LTDCA60GRDK": {
+    "count": 0,
+    "first_positions": []
+   },
+   "4FJRQ1-RQXORNYP1SG9O6S6LS-PELEUJ1Y_XI1GD": {
+    "count": 0,
+    "first_positions": []
+   }
+  },
+  "edit_distance": 3,
+  "edit_script": [
+   [
+    "replace",
+    1,
+    "F",
+    "-"
+   ],
+   [
+    "replace",
+    7,
+    "K",
+    "-"
+   ],
+   [
+    "replace",
+    8,
+    "U",
+    "-"
+   ]
+  ],
+  "huffman_bits": 1152,
+  "fixed_width_bits": 1344,
+  "huffman_code": {
+   "-": "01111",
+   "0": "010110",
+   "1": "010111",
+   "2": "101011",
+   "3": "01000",
+   "4": "011100",
+   "5": "10000",
+   "6": "111100",
+   "7": "110000",
+   "8": "011101",
+   "9": "111101",
+   "A": "111110",
+   "B": "01001",
+   "C": "110001",
+   "D": "10001",
+   "E": "11011",
+   "F": "0010",
+   "G": "10110",
+   "H": "11100",
+   "I": "111111",
+   "J": "01010",
+   "K": "1101010",
+   "L": "101010",
+   "M": "10111",
+   "N": "0110",
+   "O": "00000",
+   "P": "00001",
+   "Q": "110010",
+   "R": "110011",
+   "S": "10010",
+   "T": "0011",
+   "U": "1101011",
+   "V": "10011",
+   "W": "00010",
+   "X": "110100",
+   "Y": "00011",
+   "Z": "11101",
+   "_": "10100"
+  }
+ },
+ "chains": {
+  "chain_cost": 138404,
+  "bracketing": "((M1(M2M3))M4)",
+  "drum_value": 110,
+  "drum_pieces": [
+   5,
+   2
+  ]
+ },
+ "hard": {
+  "safety_assignment": {
+   "1": 1,
+   "2": 1,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0
+  },
+  "rations_items": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9
+  ],
+  "tour": {
+   "length": 3386,
+   "order": [
+    0,
+    7,
+    4,
+    1,
+    6,
+    3,
+    5,
+    2
+   ],
+   "status": "optimal (Held-Karp)",
+   "lower_bound": 3386
+  },
+  "sensor_cover": [
+   2,
+   7,
+   12
+  ],
+  "sensor_cover_status": "found"
+ },
+ "geometry": {
+  "closest_pair": [
+   1,
+   4
+  ],
+  "squared_distance": 7930,
+  "product_digits": 80,
+  "product_head": "36637214240224685328",
+  "product_tail": "12955443566957155392"
+ },
+ "seconds": 0.002
+}
