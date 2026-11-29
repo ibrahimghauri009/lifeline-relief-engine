@@ -1,9 +1,10 @@
 # Prediction log | LIFELINE Phase 2 | Group 42
 
-We wrote Part 1 before running a single timing experiment, and committed it
-on its own so the repository history shows the order. Part 2 was added after
-the experiments in `experiments/run_experiments.py` finished. We did not
-change any prediction after seeing the numbers.
+We wrote Part 1 before running a single timing experiment. Part 2 was added
+after the experiments in `experiments/run_experiments.py` finished, and we did
+not change any prediction after seeing the numbers. Both parts reached the
+repository in the same commit, so the Git history does not show this order;
+this note is the record of it.
 
 How to read the predictions. On a log-log plot of time against input size, a
 straight line with slope k means time grows like size^k. So "slope 1" means
