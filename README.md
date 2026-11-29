@@ -17,22 +17,6 @@ for fixture and verification details. The report shows the actual run,
 including the four traps and the per-case result. These are Phase 1 validation
 measurements. The proposal identifies the Phase 2 solvers and baselines.
 
-## Before submitting
-
-1. Create a private repository named lifeline-relief-engine.
-   The name uses the roll-number style in the assignment example and the
-   section letter A from DS-A.
-2. Add course staff as collaborators using the class announcement:
-   Rida-Zubair, aymanirshad, and mariamshaiq.
-3. Each group member should review, run, and contribute to their assigned
-   portion, then commit their own work with a descriptive message. Keep the
-   commit history and review the entire package together.
-4. Replace the placeholder in repository.txt with the private repository
-   URL. Confirm that the page 2 work-division entries reflect the work
-   each person actually completed before submitting the proposal.
-5. Recreate the ZIP after the last changes. One group member submits it
-   to Google Classroom.
-
 ## Proposal references
 
 [1] MIT OpenCourseWare, Introduction to Algorithms, lectures on shortest paths,
