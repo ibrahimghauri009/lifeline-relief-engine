@@ -1,7 +1,28 @@
-# LIFELINE | Algorithmic Relief-Command Engine | Group 42
+# LIFELINE: Algorithmic Relief-Command Engine
 
-Design and Analysis of Algorithms, FAST-NUCES Islamabad, section DS-A.
-Seed 42. Repository: see `repository.txt`.
+Course project for Design and Analysis of Algorithms, FAST-NUCES Islamabad (Fall 2026),
+built by a team of three: **Ali Haroon**, **Ibrahim Ghauri** and **Measam**. Group 42, seed 42.
+
+A disaster-relief engine that plays 50 generated cases day by day and solves nine decision
+problems, each with a primary algorithm and a baseline we measured it against. Heaps,
+union-find and big-number multiplication are our own code; 218 tests pass.
+
+| Result | Primary vs baseline |
+|---|---|
+| Cable plan on 1,655 locations | Kruskal **22x faster** than dense Prim |
+| Phrase search on the adversarial "near-miss" log | KMP **6.7x faster** than naive scan |
+| Closest pair at 8,000 sites | Divide and conquer **174x faster** than all pairs |
+| Cargo on the trap case | Greedy by value/kg reaches only **22%** of the DP optimum |
+| Cheapest route with shuffled edges | Bellman-Ford **232x slower** than Dijkstra |
+
+<p>
+<img src="results/plots/09_F_cable.png" width="32%" alt="Kruskal vs dense Prim, time against size on a log-log scale">
+<img src="results/plots/06_E_search.png" width="32%" alt="KMP vs naive scan, time against log length on a log-log scale">
+<img src="results/plots/18_quality.png" width="32%" alt="Answer quality of each baseline relative to the primary over 50 cases">
+</p>
+
+Every number above comes from `results/` and can be regenerated with the commands below.
+Predicted growth rates were written down before measuring; see `prediction_log.md`.
 
 Phase 1 built the 50-case world (`cases.xlsx`), its generator and its
 validator. Phase 2, in this repository, solves it: nine decision modules (A to I),
